@@ -1,0 +1,1216 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giovanna Carvalho | Massoterapia & Estética</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #f8e9ed;
+  --pink-dark: #ead0d8;
+  --pink-light: #fff8fa;
+  --gold: hsl(317, 64%, 78%);
+  --gold-light: #d8bd88;
+  --white: #ffffff;
+  --text: #625255;
+  --dark: #403338;
+  --bg: #fffdfd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 10px;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.08;
+  margin-bottom: 18px;
+}
+
+.section-desc {
+  max-width: 560px;
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 45px;
+}
+
+.btn {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  color: white;
+  padding: 15px 27px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold);
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: white;
+}
+
+
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(255,255,255,.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #f1e6e7;
+}
+
+.nav {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 33px;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.logo small {
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 8px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--text);
+  text-align: center;
+  margin-top: 7px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-agendar {
+  padding: 12px 18px;
+  border: 1px solid var(--gold);
+  color: var(--gold) !important;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: var(--gold);
+}
+
+
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 82px;
+  background:
+    linear-gradient(90deg, rgba(255,250,251,.98) 0%,
+    rgba(255,250,251,.92) 40%,
+    rgba(255,250,251,.1) 100%),
+    url("fotinho.jpg")
+    center/cover;
+    
+}
+
+.hero-content {
+  max-width: 650px;
+  padding: 80px 0;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 7vw, 90px);
+  line-height: .95;
+  margin-bottom: 30px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.hero p {
+  max-width: 470px;
+  font-size: 13px;
+  line-height: 2.1;
+  margin-bottom: 35px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+
+
+.image-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 20px;
+}
+
+.image-grid img {
+  height: 340px;
+  transition: .5s;
+}
+
+.image-grid img:hover {
+  transform: translateY(-5px);
+}
+
+
+
+.about {
+  background: var(--pink-light);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.about-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.about-images img {
+  height: 320px;
+}
+
+.about-images img:nth-child(2) {
+  margin-top: 55px;
+}
+
+.about-images img:nth-child(3) {
+  height: 230px;
+  grid-column: 1 / 3;
+}
+
+.about-text p {
+  font-size: 13px;
+  line-height: 2.2;
+  margin-bottom: 20px;
+}
+
+
+
+.services {
+  background: white;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.service-card {
+  background: white;
+  border: 1px solid #f1e8e8;
+  transition: .4s;
+}
+
+.service-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(160, 120, 130, .1);
+}
+
+.service-card img {
+  height: 270px;
+}
+
+.service-info {
+  padding: 26px;
+}
+
+.service-info h3 {
+  font-size: 29px;
+  margin-bottom: 12px;
+}
+
+.service-info p {
+  font-size: 12px;
+  line-height: 1.9;
+  min-height: 66px;
+}
+
+.service-info button {
+  border: none;
+  background: none;
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-size: 10px;
+  text-transform: uppercase;
+  margin-top: 20px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--gold-light);
+}
+
+
+
+.details {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  inset: 0;
+  background: rgba(40, 30, 35, .65);
+  padding: 25px;
+  overflow-y: auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.details.active {
+  display: flex;
+}
+
+.details-box {
+  position: relative;
+  width: min(950px, 100%);
+  background: white;
+  padding: 45px;
+}
+
+.details-close {
+  position: absolute;
+  top: 18px;
+  right: 23px;
+  font-size: 27px;
+  border: none;
+  background: none;
+  color: var(--gold);
+}
+
+.details-box h2 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.details-box p {
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 22px;
+}
+
+.details-gallery {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.details-gallery img {
+  height: 210px;
+}
+
+
+
+.experience {
+  background: var(--pink);
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.experience-card {
+  background: white;
+  padding: 0 0 25px;
+}
+
+.experience-card img {
+  height: 230px;
+}
+
+.experience-card h3 {
+  font-size: 26px;
+  margin: 20px 24px 8px;
+}
+
+.experience-card p {
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 0 24px;
+}
+
+.stars {
+  color: var(--gold);
+  letter-spacing: 4px;
+  margin: 20px 24px 0;
+}
+
+/* FEEDBACK */
+
+.feedback {
+  text-align: center;
+}
+
+.feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+  text-align: left;
+}
+
+.feedback-card {
+  border: 1px solid #f1e4e7;
+  padding: 35px;
+  background: var(--pink-light);
+}
+
+.feedback-card .stars {
+  margin: 0 0 20px;
+}
+
+.feedback-card p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 25px;
+}
+
+.feedback-card h3 {
+  font-size: 20px;
+}
+
+
+.contact {
+  background: #fff9fb;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-item h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.contact-item p {
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.contact-images {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.contact-images img {
+  height: 175px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  border: 1px solid #eadadd;
+  background: white;
+  padding: 16px;
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--gold);
+}
+
+.contact-form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: fit-content;
+}
+
+
+
+footer {
+  background: #f5e8eb;
+  padding: 60px 0 25px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold);
+  font-size: 38px;
+}
+
+footer p {
+  font-size: 11px;
+  line-height: 2;
+  margin: 12px 0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin: 25px 0;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.copyright {
+  padding-top: 25px;
+  border-top: 1px solid #e6d4d8;
+  font-size: 10px;
+}
+
+
+
+.whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 1000;
+  background: #bca06a;
+  color: white;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.15);
+  transition: .3s;
+}
+
+.whatsapp:hover {
+  transform: scale(1.08);
+}
+
+
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .8s;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+@media(max-width:900px) {
+  .nav-links {
+    gap: 15px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .about-grid,
+  .contact-grid {
+    gap: 30px;
+  }
+}
+
+@media(max-width:700px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 82px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    padding: 30px;
+    gap: 24px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    background:
+      linear-gradient(rgba(255,250,251,.88),rgba(255,250,251,.88)),
+      url("fotinho.jpg")
+      center/cover;
+  }
+
+  .hero h1 {
+    font-size: 62px;
+  }
+
+  .section {
+    padding: 70px 0;
+  }
+
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .image-grid img {
+    height: 260px;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-images img {
+    height: 220px;
+  }
+
+  .about-images img:nth-child(3) {
+    height: 180px;
+  }
+
+  .service-grid,
+  .experience-grid,
+  .feedback-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card img {
+    height: 270px;
+  }
+
+  .details-box {
+    padding: 30px 20px;
+  }
+
+  .details-box h2 {
+    font-size: 35px;
+  }
+
+  .details-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .details-gallery img {
+    height: 230px;
+  }
+
+  .contact-images img {
+    height: 120px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="logo">
+      Giovanna Carvalho
+      <small>Massoterapia & Estética</small>
+    </a>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio" onclick="closeMenu()">Início</a></li>
+      <li><a href="#sobre" onclick="closeMenu()">Sobre</a></li>
+      <li><a href="#servicos" onclick="closeMenu()">Serviços</a></li>
+      <li><a href="#experiencia" onclick="closeMenu()">Experiência</a></li>
+      <li><a href="#feedback" onclick="closeMenu()">Feedback</a></li>
+      <li><a href="#contato" class="nav-agendar" onclick="closeMenu()">Contato</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="hero-content reveal">
+      <div class="eyebrow">Um momento só seu</div>
+
+      <h1>Seu bem-estar.<br><span>E essência.</span></h1>
+
+      <p>
+        Um espaço pensado para desacelerar, cuidar de você e reconectar
+        corpo e mente através de experiências de relaxamento, cuidado
+        e beleza.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#servicos" class="btn">Conheça nossos serviços</a>
+        <a href="#contato" class="btn btn-outline">Agende seu momento</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container reveal">
+    <div class="eyebrow">Um ambiente de cuidado</div>
+    <h2 class="section-title">Respire. Relaxe. <br>Renove-se.</h2>
+
+    <div class="image-grid">
+      <img src="imagem 1 (2).png" alt="Massagem relaxante">
+      <img src="imagem 2.png" alt="Ambiente de spa">
+      <img src="imagem 3.png" alt="Momento de autocuidado">
+    </div>
+  </div>
+</section>
+
+
+<section class="section about" id="sobre">
+  <div class="container about-grid reveal">
+
+    <div class="about-images">
+      <img src="imagem 4.png" alt="Cuidado e relaxamento">
+      <img src="imagem 5.png" alt="Spa elegante">
+      <img src="uu.jpg" alt="Massoterapia">
+    </div>
+
+    <div class="about-text">
+      <div class="eyebrow">Sobre o espaço</div>
+      <h2 class="section-title">Cuidar de você é uma forma de amor.</h2>
+
+      <p>
+        O espaço nasceu da vontade de transformar o autocuidado em
+        algo especial. Cada detalhe é pensado para oferecer acolhimento,
+        tranquilidade e uma experiência única.
+      </p>
+
+      <p>
+        Acreditamos que cuidar do corpo também é cuidar da mente.
+        Nosso propósito é proporcionar momentos de pausa, relaxamento,
+        bem-estar e valorização de cada pessoa.
+      </p>
+
+      <a href="#contato" class="btn">Conheça nosso espaço</a>
+    </div>
+  </div>
+</section>
+
+
+<section class="section services" id="servicos">
+  <div class="container reveal">
+
+    <div class="eyebrow">Nossos tratamentos</div>
+    <h2 class="section-title">Encontre seu momento de cuidado.</h2>
+    <p class="section-desc">
+      Tratamentos cuidadosamente selecionados para proporcionar
+      relaxamento, equilíbrio e cuidado pessoal.
+    </p>
+
+    <div class="service-grid">
+
+      
+      <article class="service-card">
+        <img src="imagem 2.png" alt="Massagem relaxante">
+        <div class="service-info">
+          <h3>Massagem Relaxante</h3>
+          <p>Um momento de descanso, relaxamento e cuidado para o corpo.</p>
+          <button onclick="openService(0)">Conheça o tratamento →</button>
+        </div>
+      </article>
+
+      
+      <article class="service-card">
+        <img src="imagem 35.png" alt="Massagem com ventosas">
+        <div class="service-info">
+          <h3>Massagem Terapêutica e Modeladora</h3>
+          <p>Técnicas manuais voltadas ao conforto e bem-estar muscular.</p>
+          <button onclick="openService(1)">Conheça o tratamento →</button>
+        </div>
+      </article>
+
+      
+      <article class="service-card">
+        <img src="imagem 3.png" alt="Tratamento facial">
+        <div class="service-info">
+          <h3>Limpeza de Pele</h3>
+          <p>Cuidado facial dedicado à higienização e saúde da pele.</p>
+          <button onclick="openService(2)">Conheça o tratamento →</button>
+        </div>
+      </article>
+
+      
+      <article class="service-card">
+        <img src="imagem 1 (2).png" alt="Drenagem">
+        <div class="service-info">
+          <h3>Ventosaterapia</h3>
+          <p>Uso de ventosas para promover relaxamento e alívio muscular.</p>
+          <button onclick="openService(3)">Conheça o tratamento →</button>
+        </div>
+      </article>
+
+      
+      <article class="service-card">
+        <img src="imagem 40.png" alt="Spa corporal">
+        <div class="service-info">
+          <h3>Design de Sombrancelha</h3>
+          <p> Bem-estar e beleza para suas sombrancelhas.</p>
+          <button onclick="openService(4)">Conheça o serviço →</button>
+        </div>
+      </article>
+
+      
+      <article class="service-card">
+        <img src="ll.jpg" alt="Spa e autocuidado">
+        <div class="service-info">
+          <h3>Produtos que utilizamos</h3>
+          <p>Uma experiência especial de pausa, relaxamento e autocuidado.</p>
+          <button onclick="openService(5)">Conheça o tratamento →</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<div class="details" id="serviceModal">
+  <div class="details-box">
+    <button class="details-close" onclick="closeService()">×</button>
+    <div class="eyebrow">Giovanna Carvalho • Massoterapia & Estética</div>
+    <h2 id="detailTitle"></h2>
+    <p id="detailText"></p>
+
+    <div class="details-gallery" id="detailImages"></div>
+
+    <a id="detailWhatsapp" href="#" target="_blank" class="btn">
+      Agendar este tratamento
+    </a>
+  </div>
+</div>
+
+
+<section class="section experience" id="experiencia">
+  <div class="container reveal">
+    <div class="eyebrow">Uma experiência completa</div>
+    <h2 class="section-title">Muito além de um tratamento.</h2>
+    <p class="section-desc">
+      Cada experiência é um convite para desacelerar, acolher
+      suas necessidades e dedicar um tempo a si mesma.
+    </p>
+
+    <div class="experience-grid">
+      <article class="experience-card">
+        <img src="imagem 2.png" alt="Relaxamento">
+        <h3>Relaxamento</h3>
+        <p>Permita-se desacelerar e aproveitar um momento de tranquilidade.</p>
+      </article>
+
+      <article class="experience-card">
+        <img src="imagem 36.png.png" alt="Bem-estar">
+        <h3>Bem-estar</h3>
+        <p>Cuide de si com atenção, delicadeza e acolhimento.</p>
+      </article>
+
+      <article class="experience-card">
+        <img src="foto2.png" alt="Autocuidado">
+        <h3>Autocuidado</h3>
+        <p>Transforme pequenos momentos em hábitos de cuidado e valorização.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="section feedback" id="feedback">
+  <div class="container reveal">
+
+    <div class="eyebrow">Experiências compartilhadas</div>
+    <h2 class="section-title">O carinho de quem viveu.</h2>
+    <p class="section-desc" style="margin-left:auto;margin-right:auto;">
+      Cada experiência é única. Aqui, você poderá conhecer
+      relatos de clientes que passaram pelo nosso espaço.
+    </p>
+
+    <div class="feedback-grid">
+
+      <article class="feedback-card">
+        <div class="stars">★★★★★</div>
+        <p>“Ventosa é vida, minha dor que estava a duas semanas parou depois do procedimento.”</p>
+        
+      </article>
+
+      <article class="feedback-card">
+        <div class="stars">★★★★★</div>
+        <p>“Me ajudou a relaxar bastante, estava bem tensa e a massagem ajudou a aliviar as dores!”</p>
+        
+      </article>
+
+      <article class="feedback-card">
+        <div class="stars">★★★★★</div>
+        <p>“Hoje amanheci bem mais relaxada. A massagem modeladora deixou minha barriga menos inchada!”</p>
+        
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="section contact" id="contato">
+  <div class="container reveal">
+
+    <div class="eyebrow">Vamos cuidar de você?</div>
+    <h2 class="section-title">Seu próximo momento começa aqui.</h2>
+    <p class="section-desc">
+      Entre em contato para conhecer os tratamentos,
+      consultar horários e agendar seu atendimento.
+    </p>
+
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <div class="contact-item">
+          <h3>WhatsApp</h3>
+          <p>Agendamentos e informações sobre nossos serviços.</p>
+          <a class="btn" id="contactWhats" href="#" target="_blank">Conversar pelo WhatsApp</a>
+        </div>
+
+        <div class="contact-item">
+          <h3>Instagram</h3>
+          <p>Acompanhe novidades, dicas e momentos especiais.</p>
+          <a href="https://instagram.com/giovanna_estetica0" target="_blank" class="btn btn-outline">Visitar Instagram</a>
+        </div>
+
+        <div class="contact-item">
+          <h3>Atendimento</h3>
+          <p>Horário de atendimento mediante agendamento.</p>
+        </div>
+
+        <div class="contact-images"> </div>
+      </div>
+
+      
+      <form class="contact-form" onsubmit="sendForm(event)">
+        <input type="text" id="name" placeholder="Seu nome" required>
+        <input type="tel" id="phone" placeholder="Seu telefone" required>
+
+        <select id="serviceSelect" required>
+          <option value="">Selecione um serviço</option>
+          <option>Massagem Relaxante</option>
+          <option>Massagem Terapêutica e Massagem Modeladora</option>
+          <option>Limpeza de Pele</option>
+          <option>Ventosaterapia</option>
+          <option>Design de Sobrancelha</option>
+          <option>Produtos que utilizamos</option>
+          <option>Quero conhecer todos os serviços</option>
+        </select>
+
+        <textarea id="message" placeholder="Conte-nos como podemos ajudar..."></textarea>
+
+        <button type="submit" class="btn">Enviar mensagem</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="container">
+    <div class="footer-logo">Giovanna Carvalho</div>
+    <p>Massoterapia & Estética</p>
+    <p>Um espaço de cuidado, beleza, equilíbrio e bem-estar.</p>
+
+    <div class="footer-links">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#contato">Contato</a>
+    </div>
+
+    <div class="copyright">
+      © 2026 Giovanna Carvalho Massoterapia & Estética — Todos os direitos reservados.
+    </div>
+  </div>
+</footer>
+
+
+<a class="whatsapp" id="floatingWhats" href="#" target="_blank" title="Agende pelo WhatsApp">
+  ☎
+</a>
+
+<script>
+
+const WHATSAPP = "5571987149476";
+
+
+const INSTAGRAM = "https://instagram.com/giovanna_estetica0";
+
+
+
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+
+function closeMenu() {
+  document.getElementById("navLinks").classList.remove("active");
+}
+
+
+const serviceData = [
+  {
+    title: "Massagem Relaxante",
+    text: "Uma experiência de cuidado que utiliza movimentos suaves e ritmados para proporcionar relaxamento, aliviar tensões do cotidiano e promover uma agradável sensação de bem-estar. Ideal para quem deseja desacelerar e reservar um tempo para si.",
+    images: [
+      "foto.png",
+      "foto2.png",
+      "foto3.png"
+    ]
+  },
+  {
+    title: "Massagem Terapêutica e Modeladora",
+    text: "Técnicas manuais selecionadas de acordo com as necessidades individuais, voltadas ao conforto muscular e à sensação de bem-estar. O atendimento é personalizado e respeita os limites e as particularidades de cada pessoa.",
+    images: [
+      "foto8.png",
+      "foto9.png",
+      "foto10.png"
+    ]
+  },
+  {
+    title: "Limpeza de Pele",
+    text: "Um cuidado facial dedicado à higienização da pele, remoção de impurezas e cuidado com a aparência e textura. A escolha dos produtos e etapas é adaptada conforme a avaliação e as características da pele.",
+    images: [
+      "foto4.jpg",
+      "foto6.jpg",
+      "imagem 3.png"
+    ]
+  },
+  {
+    title: " Ventosaterapia",
+    text: "Ajuda na melhora de dores musculares e inflamações. O atendimento é individualizado e busca proporcionar conforto e sensação de leveza.",
+    images: [
+      "imagem 34.png",
+      "imagem 38.png",
+      "imagem 36.png.png"
+    ]
+  },
+  {
+    title: "Design de Sombrancelha",
+    text: "Design de sombrancelha personalizado para realçar o rosto e criar um visual harmonioso.",
+    images: [
+      "foto 41.png",
+      "imagem 40.png",
+      "foto 33.png"
+    ]
+  },
+  {
+    title: "Produtos",
+    text: "O uso de produtos de qualidade que contribuem para uma experiência especial que reúne momentos de relaxamento e cuidado. Um ritual preparado para quem deseja se desconectar da rotina e aproveitar uma pausa com tranquilidade, acolhimento e bem-estar.",
+    images: [
+      "kk.jpg",
+      "ll.jpg",
+      "uu.jpg"
+    ]
+  }
+];
+
+function openService(index) {
+  const service = serviceData[index];
+
+  document.getElementById("detailTitle").textContent = service.title;
+  document.getElementById("detailText").textContent = service.text;
+
+  document.getElementById("detailImages").innerHTML =
+    service.images.map(img =>
+      `<img src="${img}" alt="${service.title}">`
+    ).join("");
+
+  const text = `Olá! Gostaria de saber mais sobre ${service.title} e realizar um agendamento.`;
+  document.getElementById("detailWhatsapp").href =
+    `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+
+  document.getElementById("serviceModal").classList.add("active");
+  document.body.style.overflow = "hidden";
+}
+
+function closeService() {
+  document.getElementById("serviceModal").classList.remove("active");
+  document.body.style.overflow = "auto";
+}
+
+document.getElementById("serviceModal").addEventListener("click", function(e) {
+  if (e.target === this) closeService();
+});
+
+document.addEventListener("keydown", function(e) {
+  if (e.key === "Escape") closeService();
+});
+
+
+
+const generalMessage = encodeURIComponent(
+  "Olá! Gostaria de conhecer os serviços e agendar um atendimento."
+);
+
+document.getElementById("floatingWhats").href =
+  `https://wa.me/${WHATSAPP}?text=${generalMessage}`;
+
+document.getElementById("contactWhats").href =
+  `https://wa.me/${WHATSAPP}?text=${generalMessage}`;
+
+
+
+function sendForm(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const service = document.getElementById("serviceSelect").value;
+  const message = document.getElementById("message").value;
+
+  const text = `Olá! Meu nome é ${name}.
+Meu telefone: ${phone}
+Serviço de interesse: ${service}
+Mensagem: ${message}`;
+
+  window.open(
+    `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`,
+    "_blank"
+  );
+}
+
+
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+</script>
+
+</body>
+</html>
